@@ -1,0 +1,2 @@
+timestamp_ist,mode,symbol,ltp,action,confidence,sl,target,qty,status,reason
+2026-12-08 11:53:36,MANUAL_TEST,HDFCBANK,873.75,HOLD,0,0.0,0.0,0,Signal is HOLD,"Fallback: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
