@@ -6,3 +6,6 @@ timestamp_ist,mode,symbol,ltp,action,confidence,sl,target,qty,status,reason
 2026-12-16 11:38:37,DRY_RUN,TCS,2580.0,HOLD,65,2605.0,2530.0,0,Signal is HOLD,"Price is in a downtrend with volume, but RSI at 21.76 is oversold below the 28 threshold."
 2026-12-17 14:55:16,DRY_RUN,TCS,2492.9,HOLD,0,0.0,0.0,0,Signal is HOLD,"Fallback: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 2026-12-23 11:13:39,DRY_RUN,HDFCBANK,855.8,HOLD,0,0.0,0.0,0,Signal is HOLD,"Fallback: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+2026-12-25 10:19:33,DRY_RUN,HDFCBANK,857.4,SELL,80,861.2,849.5,131,Approved,Bearish EMA alignment with high-volume breakdown below 860 support and RSI at 43.41 confirming downside momentum.
+2026-12-25 10:19:45,DRY_RUN,TCS,2468.2,HOLD,55,2478.5,2447.6,0,Signal is HOLD,Price below bearish EMAs but consolidating in 2463-2478 range with RSI at 58.99; wait for breakdown below 2463.
+2026-12-25 10:19:50,DRY_RUN,INFY,1080.0,SELL,82,1087.0,1065.0,71,Approved,Clean bearish EMA alignment with high-volume breakdown below 1082 support and RSI at 46.41.
